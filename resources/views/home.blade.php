@@ -1,5 +1,9 @@
-<div> 
-    <!-- Simplicity is an acquired taste. - Katharine Gerould --> 
-Selamat Datang di Toko Bunga Terbaik {{$nama}}<br> 
-Anda adalah seorang {{$pekerjaan}} 
-</div>  
+@extends('layouts.app')
+
+@section('content')
+<div class="card">
+    <h1>🏠 Home</h1>
+    <p>Selamat datang di website PBL kami 🚀</p>
+    <a class="btn" href="/about">Mulai Jelajah</a>
+</div>
+@endsection
